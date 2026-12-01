@@ -1029,7 +1029,7 @@
       "id": 26,
       "attributes": {
         "appVersion": {
-          "min": "5.297.0"
+          "min": "5.304.0"
         },
         "isFreemiumPIREligible": {
           "value": true
@@ -1043,7 +1043,7 @@
       "id": 27,
       "attributes": {
         "appVersion": {
-          "min": "5.297.0"
+          "min": "5.304.0"
         },
         "isFreemiumPIREligible": {
           "value": true
@@ -1056,11 +1056,11 @@
     {
       "id": 28,
       "targetPercentile": {
-        "before": 0
+        "before": 0.05
       },
       "attributes": {
         "appVersion": {
-          "min": "5.297.0"
+          "min": "5.304.0"
         },
         "isFreemiumPIREligible": {
           "value": true
