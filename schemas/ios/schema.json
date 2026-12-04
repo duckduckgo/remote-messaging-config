@@ -316,7 +316,7 @@
     "NavigationTarget": {
       "type": "string",
       "description": "Valid navigation targets for the navigation action type",
-      "enum": ["duckai.settings", "pir.main", "settings", "settings.general", "feedback", "sync", "import.passwords", "appearance"]
+      "enum": ["duckai.settings", "pir.main", "settings", "settings.general", "feedback", "sync", "import.passwords", "appearance", "subscription.settings"]
     },
     "DisplayConditions": {
       "type": "object",
