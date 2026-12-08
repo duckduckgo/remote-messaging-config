@@ -283,6 +283,7 @@
             "messageShown": { "$ref": "#/definitions/SingleValueStringArrayAttribute" },
             "isCurrentFreemiumPIRUser": { "$ref": "#/definitions/SingleValueBooleanAttribute" },
             "isCurrentPIRUser": { "$ref": "#/definitions/SingleValueBooleanAttribute" },
+            "isWebExtensionsInstalled": { "$ref": "#/definitions/SingleValueBooleanAttribute" },
             "allFeatureFlagsEnabled": { "$ref": "#/definitions/SingleValueStringArrayAttribute" },
             "syncEnabled": { "$ref": "#/definitions/SingleValueBooleanAttribute" },
             "shouldShowWinBackOfferUrgencyMessage": { "$ref": "#/definitions/SingleValueBooleanAttribute" },

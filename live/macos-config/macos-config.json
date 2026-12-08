@@ -1,6 +1,26 @@
 {
-  "version": 64,
+  "version": 65,
   "messages": [
+    {
+      "id": "macos_test_is_web_extensions_installed_true",
+      "content": {
+        "messageType": "medium",
+        "titleText": "[TEST] isWebExtensionsInstalled = true",
+        "descriptionText": "Test message for the macOS isWebExtensionsInstalled matcher. You installed at least one web extension. Do not merge.",
+        "placeholder": "Announce"
+      },
+      "matchingRules": [32]
+    },
+    {
+      "id": "macos_test_is_web_extensions_installed_false",
+      "content": {
+        "messageType": "medium",
+        "titleText": "[TEST] isWebExtensionsInstalled = false",
+        "descriptionText": "Test message for the macOS isWebExtensionsInstalled matcher. You have no web extensions installed. Do not merge.",
+        "placeholder": "Announce"
+      },
+      "matchingRules": [33]
+    },
     {
       "id": "macos_privacy_pro_exit_survey_1",
       "content": {
@@ -621,6 +641,40 @@
     }
   ],
   "rules": [
+    {
+      "id": 32,
+      "attributes": {
+        "isInternalUser": {
+          "value": true
+        },
+        "osApi": {
+          "min": "15.4.0"
+        },
+        "appVersion": {
+          "min": "1.220.0"
+        },
+        "isWebExtensionsInstalled": {
+          "value": true
+        }
+      }
+    },
+    {
+      "id": 33,
+      "attributes": {
+        "isInternalUser": {
+          "value": true
+        },
+        "osApi": {
+          "min": "15.4.0"
+        },
+        "appVersion": {
+          "min": "1.220.0"
+        },
+        "isWebExtensionsInstalled": {
+          "value": false
+        }
+      }
+    },
     {
       "id": 1,
       "attributes": {
