@@ -1,114 +1,114 @@
 {
-  "version": 142,
+  "version": 143,
   "messages": [
     {
-      "id": "ios15_eos_early_notice_can_update",
+      "id": "ios15_eos_urgent_notice_can_update",
       "content": {
         "messageType": "medium",
-        "titleText": "We're ending support for iOS 15 soon",
-        "descriptionText": "Our app will stop supporting iOS 15 on January 11, 2027. You can still use the last available version, but won't receive updates or fixes. Update to iOS 16 or later to stay fully supported.",
-        "placeholder": "Announce"
+        "titleText": "Support for iOS 15 ends on January 11, 2027. Take action now!",
+        "descriptionText": "After January 11, 2027, iOS 15 users can still use the last available version of our app, but won't receive updates or fixes. Update to iOS 16 or later to stay fully supported.",
+        "placeholder": "CriticalUpdate"
       },
       "translations": {
         "bg": {
-          "titleText": "Скоро прекратяваме поддръжката на iOS 15",
-          "descriptionText": "От 11 януари 2027 г. нашето приложение вече няма да поддържа iOS 15. Можете да продължите да използвате последната налична версия, но няма да получавате актуализации и корекции. Актуализирайте до iOS 16 или по-нова версия, за да запазите пълната поддръжка."
+          "titleText": "Поддръжката на iOS 15 приключва на 11 януари 2027 г. Действайте сега!",
+          "descriptionText": "След 11 януари 2027 г. потребителите на iOS 15 могат да продължат да използват последната налична версия на нашето приложение, но няма да получават актуализации и корекции. Актуализирайте до iOS 16 или по-нова версия, за да запазите пълната поддръжка."
         },
         "cs": {
-          "titleText": "Brzy ukončíme podporu iOS 15",
-          "descriptionText": "Naše aplikace přestane 11. ledna 2027 podporovat iOS 15. Poslední dostupnou verzi můžeš dál používat, ale nebudeš dostávat aktualizace ani opravy. Aktualizuj na iOS 16 nebo novější, aby aplikace byla dál plně podporovaná."
+          "titleText": "Podpora iOS 15 končí 11. ledna 2027. Jednej hned!",
+          "descriptionText": "Po 11. lednu 2027 budou moct uživatelé iOS 15 dál používat poslední dostupnou verzi naší aplikace, ale nebudou dostávat aktualizace ani opravy. Aktualizuj na iOS 16 nebo novější, aby aplikace byla dál plně podporovaná."
         },
         "da": {
-          "titleText": "Vi stopper snart understøttelsen af iOS 15",
-          "descriptionText": "Vores app stopper med at understøtte iOS 15 den 11. januar 2027. Du kan stadig bruge den seneste tilgængelige version, men du får ikke opdateringer eller rettelser. Opdater til iOS 16 eller nyere for fortsat at have fuld understøttelse."
+          "titleText": "Understøttelsen af iOS 15 slutter den 11. januar 2027. Handl nu!",
+          "descriptionText": "Efter den 11. januar 2027 kan iOS 15-brugere stadig bruge den seneste tilgængelige version af vores app, men de får ikke opdateringer eller rettelser. Opdater til iOS 16 eller nyere for fortsat at have fuld understøttelse."
         },
         "de": {
-          "titleText": "Wir beenden bald die Unterstützung für iOS 15",
-          "descriptionText": "Unsere App unterstützt iOS 15 ab dem 11. Januar 2027 nicht mehr. Du kannst die letzte verfügbare Version weiterhin nutzen, erhältst aber keine Updates oder Fehlerbehebungen mehr. Aktualisiere auf iOS 16 oder neuer, um weiterhin vollständig unterstützt zu werden."
+          "titleText": "Die Unterstützung für iOS 15 endet am 11. Januar 2027. Handle jetzt!",
+          "descriptionText": "Nach dem 11. Januar 2027 können iOS 15-Nutzer die letzte verfügbare Version unserer App weiterhin nutzen, erhalten aber keine Updates oder Fehlerbehebungen mehr. Aktualisiere auf iOS 16 oder neuer, um weiterhin vollständig unterstützt zu werden."
         },
         "el": {
-          "titleText": "Σύντομα θα σταματήσουμε την υποστήριξη του iOS 15",
-          "descriptionText": "Η εφαρμογή μας θα σταματήσει να υποστηρίζει το iOS 15 στις 11 Ιανουαρίου 2027. Μπορείς να συνεχίσεις να χρησιμοποιείς την τελευταία διαθέσιμη έκδοση, αλλά δεν θα λαμβάνεις ενημερώσεις ή διορθώσεις. Κάνε ενημέρωση σε iOS 16 ή νεότερη έκδοση για να συνεχίσεις να έχεις πλήρη υποστήριξη."
+          "titleText": "Η υποστήριξη του iOS 15 λήγει στις 11 Ιανουαρίου 2027. Ενέργησε τώρα!",
+          "descriptionText": "Μετά τις 11 Ιανουαρίου 2027, οι χρήστες του iOS 15 μπορούν να συνεχίσουν να χρησιμοποιούν την τελευταία διαθέσιμη έκδοση της εφαρμογής μας, αλλά δεν θα λαμβάνουν ενημερώσεις ή διορθώσεις. Κάνε ενημέρωση σε iOS 16 ή νεότερη έκδοση για να συνεχίσεις να έχεις πλήρη υποστήριξη."
         },
         "es": {
-          "titleText": "Pronto dejaremos de dar soporte a iOS 15",
-          "descriptionText": "Nuestra aplicación dejará de ser compatible con iOS 15 el 11 de enero de 2027. Podrás seguir usando la última versión disponible, pero no recibirás actualizaciones ni correcciones. Actualiza a iOS 16 o posterior para seguir teniendo soporte completo."
+          "titleText": "El soporte para iOS 15 termina el 11 de enero de 2027. ¡Actúa ahora!",
+          "descriptionText": "Después del 11 de enero de 2027, los usuarios de iOS 15 podrán seguir usando la última versión disponible de nuestra aplicación, pero no recibirán actualizaciones ni correcciones. Actualiza a iOS 16 o posterior para seguir teniendo soporte completo."
         },
         "et": {
-          "titleText": "Lõpetame peagi iOS 15 toe",
-          "descriptionText": "Meie rakendus lõpetab iOS 15 toetamise 11. jaanuaril 2027. Saad endiselt kasutada viimast saadaolevat versiooni, kuid ei saa enam värskendusi ega parandusi. Täieliku toe säilitamiseks värskenda iOS 16-le või uuemale versioonile."
+          "titleText": "iOS 15 tugi lõpeb 11. jaanuaril 2027. Tegutse kohe!",
+          "descriptionText": "Pärast 11. jaanuari 2027 saavad iOS 15 kasutajad endiselt kasutada meie rakenduse viimast saadaolevat versiooni, kuid ei saa enam värskendusi ega parandusi. Täieliku toe säilitamiseks värskenda iOS 16-le või uuemale versioonile."
         },
         "fi": {
-          "titleText": "iOS 15:n tuki päättyy pian",
-          "descriptionText": "Sovelluksemme lopettaa iOS 15:n tukemisen 11.1.2027. Voit edelleen käyttää viimeisintä saatavilla olevaa versiota, mutta et saa enää päivityksiä tai korjauksia. Päivitä iOS 16:een tai uudempaan, jotta saat edelleen täyden tuen."
+          "titleText": "iOS 15:n tuki päättyy 11.1.2027. Toimi nyt!",
+          "descriptionText": "11.1.2027 jälkeen iOS 15:n käyttäjät voivat edelleen käyttää sovelluksemme viimeisintä saatavilla olevaa versiota, mutta eivät saa enää päivityksiä tai korjauksia. Päivitä iOS 16:een tai uudempaan, jotta saat edelleen täyden tuen."
         },
         "fr": {
-          "titleText": "Nous mettrons bientôt fin à la prise en charge d'iOS 15",
-          "descriptionText": "Notre application ne prendra plus en charge iOS 15 à partir du 11 janvier 2027. Vous pourrez toujours utiliser la dernière version disponible, mais vous ne recevrez plus de mises à jour ni de correctifs. Passez à iOS 16 ou version ultérieure pour continuer à bénéficier d'une prise en charge complète."
+          "titleText": "La prise en charge d'iOS 15 prend fin le 11 janvier 2027. Agissez dès maintenant !",
+          "descriptionText": "Après le 11 janvier 2027, les utilisateurs d'iOS 15 pourront toujours utiliser la dernière version disponible de notre application, mais ne recevront plus de mises à jour ni de correctifs. Passez à iOS 16 ou version ultérieure pour continuer à bénéficier d'une prise en charge complète."
         },
         "hr": {
-          "titleText": "Uskoro prestajemo podržavati iOS 15",
-          "descriptionText": "Od 11. siječnja 2027. naša aplikacija više neće podržavati iOS 15. I dalje možeš koristiti posljednju dostupnu verziju, ali nećeš primati ažuriranja ni ispravke. Ažuriraj na iOS 16 ili noviji za punu podršku."
+          "titleText": "Podrška za iOS 15 prestaje 11. siječnja 2027. Djeluj odmah!",
+          "descriptionText": "Nakon 11. siječnja 2027. korisnici iOS-a 15 i dalje mogu koristiti posljednju dostupnu verziju naše aplikacije, ali neće primati ažuriranja ni ispravke. Ažuriraj na iOS 16 ili noviji za punu podršku."
         },
         "hu": {
-          "titleText": "Hamarosan megszüntetjük az iOS 15 támogatását",
-          "descriptionText": "Alkalmazásunk 2027. január 11-től nem támogatja az iOS 15-öt. Továbbra is használhatod a legutóbbi elérhető verziót, de nem kapsz frissítéseket és javításokat. A teljes támogatás megtartásához frissíts iOS 16-ra vagy újabbra."
+          "titleText": "Az iOS 15 támogatása 2027. január 11-én megszűnik. Cselekedj most!",
+          "descriptionText": "2027. január 11. után az iOS 15 felhasználói továbbra is használhatják alkalmazásunk legutóbbi elérhető verzióját, de nem kapnak frissítéseket és javításokat. A teljes támogatás megtartásához frissíts iOS 16-ra vagy újabbra."
         },
         "it": {
-          "titleText": "Presto termineremo il supporto per iOS 15",
-          "descriptionText": "La nostra app non supporterà più iOS 15 a partire dall'11 gennaio 2027. Potrai continuare a usare l'ultima versione disponibile, ma non riceverai aggiornamenti o correzioni. Aggiorna a iOS 16 o versioni successive per continuare a ricevere il supporto completo."
+          "titleText": "Il supporto per iOS 15 termina l'11 gennaio 2027. Agisci ora!",
+          "descriptionText": "Dopo l'11 gennaio 2027, gli utenti di iOS 15 potranno continuare a usare l'ultima versione disponibile della nostra app, ma non riceveranno aggiornamenti o correzioni. Aggiorna a iOS 16 o versioni successive per continuare a ricevere il supporto completo."
         },
         "ja": {
-          "titleText": "iOS 15のサポートを間もなく終了します",
-          "descriptionText": "本アプリは2027年1月11日をもってiOS 15のサポートを終了します。利用可能な最後のバージョンは引き続きご利用いただけますが、アップデートや修正は提供されなくなります。引き続きフルサポートを受けるには、iOS 16以降にアップデートしてください。"
+          "titleText": "iOS 15のサポートは2027年1月11日に終了します。今すぐ対応してください！",
+          "descriptionText": "2027年1月11日以降も、iOS 15をお使いの方は本アプリの利用可能な最後のバージョンを引き続きご利用いただけますが、アップデートや修正は提供されなくなります。引き続きフルサポートを受けるには、iOS 16以降にアップデートしてください。"
         },
         "lt": {
-          "titleText": "Netrukus nutrauksime iOS 15 palaikymą",
-          "descriptionText": "Nuo 2027 m. sausio 11 d. mūsų programėlė nebepalaikys iOS 15. Galėsite toliau naudoti naujausią prieinamą versiją, tačiau negausite atnaujinimų ar pataisymų. Atnaujinkite į iOS 16 ar naujesnę versiją, kad išliktų visas palaikymas."
+          "titleText": "iOS 15 palaikymas baigsis 2027 m. sausio 11 d. Veikite dabar!",
+          "descriptionText": "Po 2027 m. sausio 11 d. iOS 15 naudotojai galės toliau naudoti naujausią prieinamą mūsų programėlės versiją, tačiau negaus atnaujinimų ar pataisymų. Atnaujinkite į iOS 16 ar naujesnę versiją, kad išliktų visas palaikymas."
         },
         "lv": {
-          "titleText": "Drīzumā pārtrauksim iOS 15 atbalstu",
-          "descriptionText": "Mūsu lietotne pārtrauks atbalstīt iOS 15 2027. gada 11. janvārī. Tu joprojām vari izmantot pēdējo pieejamo versiju, taču nesaņemsi atjauninājumus vai labojumus. Atjaunini uz iOS 16 vai jaunāku versiju, lai saglabātu pilnu atbalstu."
+          "titleText": "iOS 15 atbalsts beigsies 2027. gada 11. janvārī. Rīkojies tūlīt!",
+          "descriptionText": "Pēc 2027. gada 11. janvāra iOS 15 lietotāji joprojām varēs izmantot mūsu lietotnes pēdējo pieejamo versiju, taču nesaņems atjauninājumus vai labojumus. Atjaunini uz iOS 16 vai jaunāku versiju, lai saglabātu pilnu atbalstu."
         },
         "nb": {
-          "titleText": "Vi avslutter snart støtten for iOS 15",
-          "descriptionText": "Fra 11. januar 2027 slutter appen vår å støtte iOS 15. Du kan fortsatt bruke den siste tilgjengelige versjonen, men du får ikke oppdateringer eller feilrettinger. Oppdater til iOS 16 eller nyere for å fortsatt ha full støtte."
+          "titleText": "Støtten for iOS 15 avsluttes 11. januar 2027. Handle nå!",
+          "descriptionText": "Etter 11. januar 2027 kan iOS 15-brukere fortsatt bruke den siste tilgjengelige versjonen av appen vår, men de får ikke oppdateringer eller feilrettinger. Oppdater til iOS 16 eller nyere for å fortsatt ha full støtte."
         },
         "nl": {
-          "titleText": "We stoppen binnenkort met de ondersteuning voor iOS 15",
-          "descriptionText": "Onze app ondersteunt iOS 15 vanaf 11 januari 2027 niet meer. Je kunt de laatst beschikbare versie blijven gebruiken, maar je ontvangt geen updates of oplossingen meer. Update naar iOS 16 of later om volledig ondersteund te blijven."
+          "titleText": "Ondersteuning voor iOS 15 stopt op 11 januari 2027. Kom nu in actie!",
+          "descriptionText": "Na 11 januari 2027 kunnen iOS 15-gebruikers de laatst beschikbare versie van onze app blijven gebruiken, maar ze ontvangen geen updates of oplossingen meer. Update naar iOS 16 of later om volledig ondersteund te blijven."
         },
         "pl": {
-          "titleText": "Wkrótce kończymy wsparcie dla iOS 15",
-          "descriptionText": "Od 11 stycznia 2027 r. nasza aplikacja przestanie obsługiwać iOS 15. Nadal możesz korzystać z ostatniej dostępnej wersji, ale nie będziesz otrzymywać aktualizacji ani poprawek. Zaktualizuj system do iOS 16 lub nowszego, aby nadal mieć pełne wsparcie."
+          "titleText": "Wsparcie dla iOS 15 kończy się 11 stycznia 2027 r. Działaj już teraz!",
+          "descriptionText": "Po 11 stycznia 2027 r. użytkownicy iOS 15 nadal będą mogli korzystać z ostatniej dostępnej wersji naszej aplikacji, ale nie będą otrzymywać aktualizacji ani poprawek. Zaktualizuj system do iOS 16 lub nowszego, aby nadal mieć pełne wsparcie."
         },
         "pt": {
-          "titleText": "Em breve, vamos deixar de suportar o iOS 15",
-          "descriptionText": "A nossa aplicação vai deixar de suportar o iOS 15 a 11 de janeiro de 2027. Podes continuar a usar a última versão disponível, mas não vais receber atualizações nem correções. Atualiza para o iOS 16 ou posterior para continuares a ter suporte total."
+          "titleText": "O suporte para o iOS 15 termina a 11 de janeiro de 2027. Age já!",
+          "descriptionText": "Após 11 de janeiro de 2027, os utilizadores do iOS 15 podem continuar a usar a última versão disponível da nossa aplicação, mas não vão receber atualizações nem correções. Atualiza para o iOS 16 ou posterior para continuares a ter suporte total."
         },
         "ro": {
-          "titleText": "În curând nu vom mai oferi asistență pentru iOS 15",
-          "descriptionText": "Aplicația noastră nu va mai accepta iOS 15 începând cu 11 ianuarie 2027. Poți folosi în continuare ultima versiune disponibilă, dar nu vei mai primi actualizări sau remedieri. Actualizează la iOS 16 sau o versiune ulterioară pentru a beneficia în continuare de asistență completă."
+          "titleText": "Asistența pentru iOS 15 se încheie pe 11 ianuarie 2027. Acționează acum!",
+          "descriptionText": "După 11 ianuarie 2027, utilizatorii iOS 15 pot folosi în continuare ultima versiune disponibilă a aplicației noastre, dar nu vor mai primi actualizări sau remedieri. Actualizează la iOS 16 sau o versiune ulterioară pentru a beneficia în continuare de asistență completă."
         },
         "ru": {
-          "titleText": "Скоро мы прекратим поддержку iOS 15",
-          "descriptionText": "С 11 января 2027 г. наше приложение перестанет поддерживать iOS 15. Вы по-прежнему сможете пользоваться последней доступной версией, но не будете получать обновления и исправления. Обновитесь до iOS 16 или более поздней версии, чтобы сохранить полную поддержку."
+          "titleText": "Поддержка iOS 15 прекращается 11 января 2027 г. Действуйте сейчас!",
+          "descriptionText": "После 11 января 2027 г. пользователи iOS 15 смогут по-прежнему пользоваться последней доступной версией нашего приложения, но не будут получать обновления и исправления. Обновитесь до iOS 16 или более поздней версии, чтобы сохранить полную поддержку."
         },
         "sk": {
-          "titleText": "Čoskoro ukončíme podporu iOS 15",
-          "descriptionText": "Naša aplikácia prestane 11. januára 2027 podporovať iOS 15. Poslednú dostupnú verziu môžeš naďalej používať, ale nebudeš dostávať aktualizácie ani opravy. Aktualizuj na iOS 16 alebo novší, aby aplikácia zostala plne podporovaná."
+          "titleText": "Podpora iOS 15 končí 11. januára 2027. Konaj hneď!",
+          "descriptionText": "Po 11. januári 2027 budú môcť používatelia iOS 15 naďalej používať poslednú dostupnú verziu našej aplikácie, ale nebudú dostávať aktualizácie ani opravy. Aktualizuj na iOS 16 alebo novší, aby aplikácia zostala plne podporovaná."
         },
         "sl": {
-          "titleText": "Kmalu bomo prenehali podpirati iOS 15",
-          "descriptionText": "Naša aplikacija bo 11. januarja 2027 prenehala podpirati iOS 15. Še naprej lahko uporabljate zadnjo razpoložljivo različico, vendar ne boste več prejemali posodobitev ali popravkov. Posodobite na iOS 16 ali novejšo različico, da ohranite polno podporo."
+          "titleText": "Podpora za iOS 15 se konča 11. januarja 2027. Ukrepajte zdaj!",
+          "descriptionText": "Po 11. januarju 2027 bodo uporabniki iOS 15 še naprej lahko uporabljali zadnjo razpoložljivo različico naše aplikacije, vendar ne bodo več prejemali posodobitev ali popravkov. Posodobite na iOS 16 ali novejšo različico, da ohranite polno podporo."
         },
         "sv": {
-          "titleText": "Vi slutar snart stödja iOS 15",
-          "descriptionText": "Vår app slutar stödja iOS 15 den 11 januari 2027. Du kan fortfarande använda den senaste tillgängliga versionen, men du får inga uppdateringar eller korrigeringar. Uppdatera till iOS 16 eller senare för att fortsätta få fullt stöd."
+          "titleText": "Stödet för iOS 15 upphör den 11 januari 2027. Agera nu!",
+          "descriptionText": "Efter den 11 januari 2027 kan iOS 15-användare fortfarande använda den senaste tillgängliga versionen av vår app, men de får inga uppdateringar eller korrigeringar. Uppdatera till iOS 16 eller senare för att fortsätta få fullt stöd."
         },
         "tr": {
-          "titleText": "Yakında iOS 15 desteğini sonlandırıyoruz",
-          "descriptionText": "Uygulamamız 11 Ocak 2027'den itibaren iOS 15'i desteklemeyecek. Mevcut son sürümü kullanmaya devam edebilirsiniz ancak güncelleme veya düzeltme almayacaksınız. Tam destek almaya devam etmek için iOS 16 veya sonraki bir sürüme güncelleyin."
+          "titleText": "iOS 15 desteği 11 Ocak 2027'de sona eriyor. Hemen harekete geçin!",
+          "descriptionText": "11 Ocak 2027'den sonra iOS 15 kullanıcıları uygulamamızın mevcut son sürümünü kullanmaya devam edebilir ancak güncelleme veya düzeltme almayacaktır. Tam destek almaya devam etmek için iOS 16 veya sonraki bir sürüme güncelleyin."
         }
       },
       "matchingRules": [
@@ -116,113 +116,113 @@
       ]
     },
     {
-      "id": "ios15_eos_early_notice_cannot_update",
+      "id": "ios15_eos_urgent_notice_cannot_update",
       "content": {
         "messageType": "medium",
-        "titleText": "We're ending support for iOS 15 soon",
-        "descriptionText": "Our app will stop supporting iOS 15 on January 11, 2027. You can still use the last available version, but won't receive updates or fixes. If your device supports it, update to iOS 16 or later.",
-        "placeholder": "Announce"
+        "titleText": "Support for iOS 15 ends on January 11, 2027",
+        "descriptionText": "After January 11, 2027, iOS 15 users can still use the last available app version, but won't receive updates or fixes. If your device supports it, update to iOS 16 or later.",
+        "placeholder": "CriticalUpdate"
       },
       "translations": {
         "bg": {
-          "titleText": "Скоро прекратяваме поддръжката на iOS 15",
-          "descriptionText": "От 11 януари 2027 г. нашето приложение вече няма да поддържа iOS 15. Можете да продължите да използвате последната налична версия, но няма да получавате актуализации и корекции. Ако устройството ви го поддържа, актуализирайте до iOS 16 или по-нова версия."
+          "titleText": "Поддръжката на iOS 15 приключва на 11 януари 2027 г.",
+          "descriptionText": "След 11 януари 2027 г. потребителите на iOS 15 могат да продължат да използват последната налична версия на приложението, но няма да получават актуализации и корекции. Ако устройството ви го поддържа, актуализирайте до iOS 16 или по-нова версия."
         },
         "cs": {
-          "titleText": "Brzy ukončíme podporu iOS 15",
-          "descriptionText": "Naše aplikace přestane 11. ledna 2027 podporovat iOS 15. Poslední dostupnou verzi můžeš dál používat, ale nebudeš dostávat aktualizace ani opravy. Pokud to tvoje zařízení podporuje, aktualizuj na iOS 16 nebo novější."
+          "titleText": "Podpora iOS 15 končí 11. ledna 2027",
+          "descriptionText": "Po 11. lednu 2027 budou moct uživatelé iOS 15 dál používat poslední dostupnou verzi aplikace, ale nebudou dostávat aktualizace ani opravy. Pokud to tvoje zařízení podporuje, aktualizuj na iOS 16 nebo novější."
         },
         "da": {
-          "titleText": "Vi stopper snart understøttelsen af iOS 15",
-          "descriptionText": "Vores app stopper med at understøtte iOS 15 den 11. januar 2027. Du kan stadig bruge den seneste tilgængelige version, men du får ikke opdateringer eller rettelser. Hvis din enhed understøtter det, så opdater til iOS 16 eller nyere."
+          "titleText": "Understøttelsen af iOS 15 slutter den 11. januar 2027",
+          "descriptionText": "Efter den 11. januar 2027 kan iOS 15-brugere stadig bruge den seneste tilgængelige version af appen, men de får ikke opdateringer eller rettelser. Hvis din enhed understøtter det, så opdater til iOS 16 eller nyere."
         },
         "de": {
-          "titleText": "Wir beenden bald die Unterstützung für iOS 15",
-          "descriptionText": "Unsere App unterstützt iOS 15 ab dem 11. Januar 2027 nicht mehr. Du kannst die letzte verfügbare Version weiterhin nutzen, erhältst aber keine Updates oder Fehlerbehebungen mehr. Falls dein Gerät es unterstützt, aktualisiere auf iOS 16 oder neuer."
+          "titleText": "Die Unterstützung für iOS 15 endet am 11. Januar 2027",
+          "descriptionText": "Nach dem 11. Januar 2027 können iOS 15-Nutzer die letzte verfügbare App-Version weiterhin nutzen, erhalten aber keine Updates oder Fehlerbehebungen mehr. Falls dein Gerät es unterstützt, aktualisiere auf iOS 16 oder neuer."
         },
         "el": {
-          "titleText": "Σύντομα θα σταματήσουμε την υποστήριξη του iOS 15",
-          "descriptionText": "Η εφαρμογή μας θα σταματήσει να υποστηρίζει το iOS 15 στις 11 Ιανουαρίου 2027. Μπορείς να συνεχίσεις να χρησιμοποιείς την τελευταία διαθέσιμη έκδοση, αλλά δεν θα λαμβάνεις ενημερώσεις ή διορθώσεις. Αν η συσκευή σου το υποστηρίζει, κάνε ενημέρωση σε iOS 16 ή νεότερη έκδοση."
+          "titleText": "Η υποστήριξη του iOS 15 λήγει στις 11 Ιανουαρίου 2027",
+          "descriptionText": "Μετά τις 11 Ιανουαρίου 2027, οι χρήστες του iOS 15 μπορούν να συνεχίσουν να χρησιμοποιούν την τελευταία διαθέσιμη έκδοση της εφαρμογής, αλλά δεν θα λαμβάνουν ενημερώσεις ή διορθώσεις. Αν η συσκευή σου το υποστηρίζει, κάνε ενημέρωση σε iOS 16 ή νεότερη έκδοση."
         },
         "es": {
-          "titleText": "Pronto dejaremos de dar soporte a iOS 15",
-          "descriptionText": "Nuestra aplicación dejará de ser compatible con iOS 15 el 11 de enero de 2027. Podrás seguir usando la última versión disponible, pero no recibirás actualizaciones ni correcciones. Si tu dispositivo lo permite, actualiza a iOS 16 o posterior."
+          "titleText": "El soporte para iOS 15 termina el 11 de enero de 2027",
+          "descriptionText": "Después del 11 de enero de 2027, los usuarios de iOS 15 podrán seguir usando la última versión disponible de la aplicación, pero no recibirán actualizaciones ni correcciones. Si tu dispositivo lo permite, actualiza a iOS 16 o posterior."
         },
         "et": {
-          "titleText": "Lõpetame peagi iOS 15 toe",
-          "descriptionText": "Meie rakendus lõpetab iOS 15 toetamise 11. jaanuaril 2027. Saad endiselt kasutada viimast saadaolevat versiooni, kuid ei saa enam värskendusi ega parandusi. Kui sinu seade seda toetab, värskenda iOS 16-le või uuemale versioonile."
+          "titleText": "iOS 15 tugi lõpeb 11. jaanuaril 2027",
+          "descriptionText": "Pärast 11. jaanuari 2027 saavad iOS 15 kasutajad endiselt kasutada rakenduse viimast saadaolevat versiooni, kuid ei saa enam värskendusi ega parandusi. Kui sinu seade seda toetab, värskenda iOS 16-le või uuemale versioonile."
         },
         "fi": {
-          "titleText": "iOS 15:n tuki päättyy pian",
-          "descriptionText": "Sovelluksemme lopettaa iOS 15:n tukemisen 11.1.2027. Voit edelleen käyttää viimeisintä saatavilla olevaa versiota, mutta et saa enää päivityksiä tai korjauksia. Jos laitteesi tukee sitä, päivitä iOS 16:een tai uudempaan."
+          "titleText": "iOS 15:n tuki päättyy 11.1.2027",
+          "descriptionText": "11.1.2027 jälkeen iOS 15:n käyttäjät voivat edelleen käyttää sovelluksen viimeisintä saatavilla olevaa versiota, mutta eivät saa enää päivityksiä tai korjauksia. Jos laitteesi tukee sitä, päivitä iOS 16:een tai uudempaan."
         },
         "fr": {
-          "titleText": "Nous mettrons bientôt fin à la prise en charge d'iOS 15",
-          "descriptionText": "Notre application ne prendra plus en charge iOS 15 à partir du 11 janvier 2027. Vous pourrez toujours utiliser la dernière version disponible, mais vous ne recevrez plus de mises à jour ni de correctifs. Si votre appareil le permet, passez à iOS 16 ou version ultérieure."
+          "titleText": "La prise en charge d'iOS 15 prend fin le 11 janvier 2027",
+          "descriptionText": "Après le 11 janvier 2027, les utilisateurs d'iOS 15 pourront toujours utiliser la dernière version disponible de l'application, mais ne recevront plus de mises à jour ni de correctifs. Si votre appareil le permet, passez à iOS 16 ou version ultérieure."
         },
         "hr": {
-          "titleText": "Uskoro prestajemo podržavati iOS 15",
-          "descriptionText": "Od 11. siječnja 2027. naša aplikacija više neće podržavati iOS 15. I dalje možeš koristiti posljednju dostupnu verziju, ali nećeš primati ažuriranja ni ispravke. Ako tvoj uređaj to podržava, ažuriraj na iOS 16 ili noviji."
+          "titleText": "Podrška za iOS 15 prestaje 11. siječnja 2027.",
+          "descriptionText": "Nakon 11. siječnja 2027. korisnici iOS-a 15 i dalje mogu koristiti posljednju dostupnu verziju aplikacije, ali neće primati ažuriranja ni ispravke. Ako tvoj uređaj to podržava, ažuriraj na iOS 16 ili noviji."
         },
         "hu": {
-          "titleText": "Hamarosan megszüntetjük az iOS 15 támogatását",
-          "descriptionText": "Alkalmazásunk 2027. január 11-től nem támogatja az iOS 15-öt. Továbbra is használhatod a legutóbbi elérhető verziót, de nem kapsz frissítéseket és javításokat. Ha az eszközöd támogatja, frissíts iOS 16-ra vagy újabbra."
+          "titleText": "Az iOS 15 támogatása 2027. január 11-én megszűnik",
+          "descriptionText": "2027. január 11. után az iOS 15 felhasználói továbbra is használhatják az alkalmazás legutóbbi elérhető verzióját, de nem kapnak frissítéseket és javításokat. Ha az eszközöd támogatja, frissíts iOS 16-ra vagy újabbra."
         },
         "it": {
-          "titleText": "Presto termineremo il supporto per iOS 15",
-          "descriptionText": "La nostra app non supporterà più iOS 15 a partire dall'11 gennaio 2027. Potrai continuare a usare l'ultima versione disponibile, ma non riceverai aggiornamenti o correzioni. Se il tuo dispositivo lo consente, aggiorna a iOS 16 o versioni successive."
+          "titleText": "Il supporto per iOS 15 termina l'11 gennaio 2027",
+          "descriptionText": "Dopo l'11 gennaio 2027, gli utenti di iOS 15 potranno continuare a usare l'ultima versione disponibile dell'app, ma non riceveranno aggiornamenti o correzioni. Se il tuo dispositivo lo consente, aggiorna a iOS 16 o versioni successive."
         },
         "ja": {
-          "titleText": "iOS 15のサポートを間もなく終了します",
-          "descriptionText": "本アプリは2027年1月11日をもってiOS 15のサポートを終了します。利用可能な最後のバージョンは引き続きご利用いただけますが、アップデートや修正は提供されなくなります。お使いのデバイスが対応している場合は、iOS 16以降にアップデートしてください。"
+          "titleText": "iOS 15のサポートは2027年1月11日に終了します",
+          "descriptionText": "2027年1月11日以降も、iOS 15をお使いの方はアプリの利用可能な最後のバージョンを引き続きご利用いただけますが、アップデートや修正は提供されなくなります。お使いのデバイスが対応している場合は、iOS 16以降にアップデートしてください。"
         },
         "lt": {
-          "titleText": "Netrukus nutrauksime iOS 15 palaikymą",
-          "descriptionText": "Nuo 2027 m. sausio 11 d. mūsų programėlė nebepalaikys iOS 15. Galėsite toliau naudoti naujausią prieinamą versiją, tačiau negausite atnaujinimų ar pataisymų. Jei jūsų įrenginys tai palaiko, atnaujinkite į iOS 16 ar naujesnę versiją."
+          "titleText": "iOS 15 palaikymas baigsis 2027 m. sausio 11 d.",
+          "descriptionText": "Po 2027 m. sausio 11 d. iOS 15 naudotojai galės toliau naudoti naujausią prieinamą programėlės versiją, tačiau negaus atnaujinimų ar pataisymų. Jei jūsų įrenginys tai palaiko, atnaujinkite į iOS 16 ar naujesnę versiją."
         },
         "lv": {
-          "titleText": "Drīzumā pārtrauksim iOS 15 atbalstu",
-          "descriptionText": "Mūsu lietotne pārtrauks atbalstīt iOS 15 2027. gada 11. janvārī. Tu joprojām vari izmantot pēdējo pieejamo versiju, taču nesaņemsi atjauninājumus vai labojumus. Ja tava ierīce to atbalsta, atjaunini uz iOS 16 vai jaunāku versiju."
+          "titleText": "iOS 15 atbalsts beigsies 2027. gada 11. janvārī",
+          "descriptionText": "Pēc 2027. gada 11. janvāra iOS 15 lietotāji joprojām varēs izmantot lietotnes pēdējo pieejamo versiju, taču nesaņems atjauninājumus vai labojumus. Ja tava ierīce to atbalsta, atjaunini uz iOS 16 vai jaunāku versiju."
         },
         "nb": {
-          "titleText": "Vi avslutter snart støtten for iOS 15",
-          "descriptionText": "Fra 11. januar 2027 slutter appen vår å støtte iOS 15. Du kan fortsatt bruke den siste tilgjengelige versjonen, men du får ikke oppdateringer eller feilrettinger. Hvis enheten din støtter det, kan du oppdatere til iOS 16 eller nyere."
+          "titleText": "Støtten for iOS 15 avsluttes 11. januar 2027",
+          "descriptionText": "Etter 11. januar 2027 kan iOS 15-brukere fortsatt bruke den siste tilgjengelige versjonen av appen, men de får ikke oppdateringer eller feilrettinger. Hvis enheten din støtter det, kan du oppdatere til iOS 16 eller nyere."
         },
         "nl": {
-          "titleText": "We stoppen binnenkort met de ondersteuning voor iOS 15",
-          "descriptionText": "Onze app ondersteunt iOS 15 vanaf 11 januari 2027 niet meer. Je kunt de laatst beschikbare versie blijven gebruiken, maar je ontvangt geen updates of oplossingen meer. Update naar iOS 16 of later als je apparaat dat ondersteunt."
+          "titleText": "Ondersteuning voor iOS 15 stopt op 11 januari 2027",
+          "descriptionText": "Na 11 januari 2027 kunnen iOS 15-gebruikers de laatst beschikbare versie van de app blijven gebruiken, maar ze ontvangen geen updates of oplossingen meer. Update naar iOS 16 of later als je apparaat dat ondersteunt."
         },
         "pl": {
-          "titleText": "Wkrótce kończymy wsparcie dla iOS 15",
-          "descriptionText": "Od 11 stycznia 2027 r. nasza aplikacja przestanie obsługiwać iOS 15. Nadal możesz korzystać z ostatniej dostępnej wersji, ale nie będziesz otrzymywać aktualizacji ani poprawek. Jeśli twoje urządzenie to umożliwia, zaktualizuj system do iOS 16 lub nowszego."
+          "titleText": "Wsparcie dla iOS 15 kończy się 11 stycznia 2027 r.",
+          "descriptionText": "Po 11 stycznia 2027 r. użytkownicy iOS 15 nadal będą mogli korzystać z ostatniej dostępnej wersji aplikacji, ale nie będą otrzymywać aktualizacji ani poprawek. Jeśli twoje urządzenie to umożliwia, zaktualizuj system do iOS 16 lub nowszego."
         },
         "pt": {
-          "titleText": "Em breve, vamos deixar de suportar o iOS 15",
-          "descriptionText": "A nossa aplicação vai deixar de suportar o iOS 15 a 11 de janeiro de 2027. Podes continuar a usar a última versão disponível, mas não vais receber atualizações nem correções. Se o teu dispositivo o permitir, atualiza para o iOS 16 ou posterior."
+          "titleText": "O suporte para o iOS 15 termina a 11 de janeiro de 2027",
+          "descriptionText": "Após 11 de janeiro de 2027, os utilizadores do iOS 15 podem continuar a usar a última versão disponível da aplicação, mas não vão receber atualizações nem correções. Se o teu dispositivo o permitir, atualiza para o iOS 16 ou posterior."
         },
         "ro": {
-          "titleText": "În curând nu vom mai oferi asistență pentru iOS 15",
-          "descriptionText": "Aplicația noastră nu va mai accepta iOS 15 începând cu 11 ianuarie 2027. Poți folosi în continuare ultima versiune disponibilă, dar nu vei mai primi actualizări sau remedieri. Dacă dispozitivul tău permite, actualizează la iOS 16 sau o versiune ulterioară."
+          "titleText": "Asistența pentru iOS 15 se încheie pe 11 ianuarie 2027",
+          "descriptionText": "După 11 ianuarie 2027, utilizatorii iOS 15 pot folosi în continuare ultima versiune disponibilă a aplicației, dar nu vor mai primi actualizări sau remedieri. Dacă dispozitivul tău permite, actualizează la iOS 16 sau o versiune ulterioară."
         },
         "ru": {
-          "titleText": "Скоро мы прекратим поддержку iOS 15",
-          "descriptionText": "С 11 января 2027 г. наше приложение перестанет поддерживать iOS 15. Вы по-прежнему сможете пользоваться последней доступной версией, но не будете получать обновления и исправления. Если ваше устройство это поддерживает, обновитесь до iOS 16 или более поздней версии."
+          "titleText": "Поддержка iOS 15 прекращается 11 января 2027 г.",
+          "descriptionText": "После 11 января 2027 г. пользователи iOS 15 смогут по-прежнему пользоваться последней доступной версией приложения, но не будут получать обновления и исправления. Если ваше устройство это поддерживает, обновитесь до iOS 16 или более поздней версии."
         },
         "sk": {
-          "titleText": "Čoskoro ukončíme podporu iOS 15",
-          "descriptionText": "Naša aplikácia prestane 11. januára 2027 podporovať iOS 15. Poslednú dostupnú verziu môžeš naďalej používať, ale nebudeš dostávať aktualizácie ani opravy. Ak to tvoje zariadenie podporuje, aktualizuj na iOS 16 alebo novší."
+          "titleText": "Podpora iOS 15 končí 11. januára 2027",
+          "descriptionText": "Po 11. januári 2027 budú môcť používatelia iOS 15 naďalej používať poslednú dostupnú verziu aplikácie, ale nebudú dostávať aktualizácie ani opravy. Ak to tvoje zariadenie podporuje, aktualizuj na iOS 16 alebo novší."
         },
         "sl": {
-          "titleText": "Kmalu bomo prenehali podpirati iOS 15",
-          "descriptionText": "Naša aplikacija bo 11. januarja 2027 prenehala podpirati iOS 15. Še naprej lahko uporabljate zadnjo razpoložljivo različico, vendar ne boste več prejemali posodobitev ali popravkov. Če vaša naprava to podpira, posodobite na iOS 16 ali novejšo različico."
+          "titleText": "Podpora za iOS 15 se konča 11. januarja 2027",
+          "descriptionText": "Po 11. januarju 2027 bodo uporabniki iOS 15 še naprej lahko uporabljali zadnjo razpoložljivo različico aplikacije, vendar ne bodo več prejemali posodobitev ali popravkov. Če vaša naprava to podpira, posodobite na iOS 16 ali novejšo različico."
         },
         "sv": {
-          "titleText": "Vi slutar snart stödja iOS 15",
-          "descriptionText": "Vår app slutar stödja iOS 15 den 11 januari 2027. Du kan fortfarande använda den senaste tillgängliga versionen, men du får inga uppdateringar eller korrigeringar. Om din enhet stöder det kan du uppdatera till iOS 16 eller senare."
+          "titleText": "Stödet för iOS 15 upphör den 11 januari 2027",
+          "descriptionText": "Efter den 11 januari 2027 kan iOS 15-användare fortfarande använda den senaste tillgängliga versionen av appen, men de får inga uppdateringar eller korrigeringar. Om din enhet stöder det kan du uppdatera till iOS 16 eller senare."
         },
         "tr": {
-          "titleText": "Yakında iOS 15 desteğini sonlandırıyoruz",
-          "descriptionText": "Uygulamamız 11 Ocak 2027'den itibaren iOS 15'i desteklemeyecek. Mevcut son sürümü kullanmaya devam edebilirsiniz ancak güncelleme veya düzeltme almayacaksınız. Cihazınız destekliyorsa iOS 16 veya sonraki bir sürüme güncelleyin."
+          "titleText": "iOS 15 desteği 11 Ocak 2027'de sona eriyor",
+          "descriptionText": "11 Ocak 2027'den sonra iOS 15 kullanıcıları uygulamanın mevcut son sürümünü kullanmaya devam edebilir ancak güncelleme veya düzeltme almayacaktır. Cihazınız destekliyorsa iOS 16 veya sonraki bir sürüme güncelleyin."
         }
       },
       "matchingRules": [
@@ -1214,7 +1214,7 @@
       "attributes": {
         "interactedWithMessage": {
           "value": [
-            "ios15_eos_early_notice_can_update"
+            "ios15_eos_urgent_notice_can_update"
           ],
           "fallback": false
         }
