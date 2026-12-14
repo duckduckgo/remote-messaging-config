@@ -1,5 +1,5 @@
 {
-  "version": 143,
+  "version": 144,
   "messages": [
     {
       "id": "ios15_eos_urgent_notice_can_update",
@@ -628,6 +628,30 @@
       }
     },
     {
+      "id": "ios_pir_freemium_entry_point_day_30",
+      "surfaces": [
+        "new_tab_page"
+      ],
+      "content": {
+        "messageType": "big_single_action",
+        "titleText": "Personal Information Removal",
+        "descriptionText": "DuckDuckGo will find your personal info on sites that store and sell it.",
+        "placeholder": "PIR",
+        "primaryActionText": "Start Free Scan",
+        "primaryAction": {
+          "type": "navigation",
+          "value": "pir.main"
+        }
+      },
+      "matchingRules": [
+        35
+      ],
+      "exclusionRules": [],
+      "displayConditions": {
+        "dismissAfterDaysShown": 5
+      }
+    },
+    {
       "id": "ios_pir_freemium_scan_complete_results",
       "surfaces": [
         "new_tab_page"
@@ -1134,6 +1158,26 @@
         },
         "daysSinceInstalled": {
           "min": 5
+        }
+      }
+    },
+    {
+      "id": 35,
+      "targetPercentile": {
+        "before": 1.0
+      },
+      "attributes": {
+        "appVersion": {
+          "min": "7.230.0"
+        },
+        "isFreemiumPIREligible": {
+          "value": true
+        },
+        "freemiumPIRDidActivate": {
+          "value": false
+        },
+        "daysSinceInstalled": {
+          "min": 30
         }
       }
     },
