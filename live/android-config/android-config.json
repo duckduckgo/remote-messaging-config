@@ -1,5 +1,5 @@
 {
-  "version": 131,
+  "version": 132,
   "messages": [
     {
       "id": "android_complete_your_setup_checklist",
@@ -2136,7 +2136,7 @@
     {
       "id": 28,
       "targetPercentile": {
-        "before": 0.15
+        "before": 0.30
       },
       "attributes": {
         "appVersion": {
