@@ -628,7 +628,7 @@
       }
     },
     {
-      "id": "ios_pir_freemium_entry_point_day_30",
+      "id": "ios_pir_freemium_entry_point_day_45",
       "surfaces": [
         "new_tab_page"
       ],
@@ -1177,7 +1177,7 @@
           "value": false
         },
         "daysSinceInstalled": {
-          "min": 30
+          "min": 45
         }
       }
     },
